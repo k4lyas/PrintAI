@@ -301,7 +301,7 @@ export const Home: React.FC<HomeProps> = ({ onStartCreate }) => {
           </div>
 
           <div className="flex flex-col gap-1.5 sm:items-end text-[12px]">
-            <span>Email: info@PrintAI</span>
+            <span>Email: info@printai.ru</span>
             <span>Telegram: @PrintAI</span>
             <span className="text-[#94A3B8]">Политика конфиденциальности</span>
           </div>
